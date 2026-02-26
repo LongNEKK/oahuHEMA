@@ -1,0 +1,29 @@
+nav.navbar{
+    background-color: #f3ebda !important;
+}
+footer{
+    background-color: #f3ebda !important; 
+}
+/* Link colors */
+nav.navbar .nav-link {
+    color: black !important;
+}
+
+nav.navbar .nav-link:hover,
+nav.navbar .nav-link:focus {
+    color: #333333 !important; 
+}
+
+footer a {
+    color: #bf855b !important;
+    text-decoration: none;
+}
+
+footer a:focus {
+    color: #5A2E00 !important;
+    text-decoration: underline;
+}
+footer h2,
+footer .row p {
+    color: brown;
+}
